@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key><string>com.dakshrana.quickerreminders</string>
+	<key>CFBundleName</key><string>Quicker Reminders</string>
+	<key>CFBundleDisplayName</key><string>Quicker Reminders</string>
+	<key>CFBundleExecutable</key><string>QuickerReminders</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>0.1</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSRemindersFullAccessUsageDescription</key><string>Quicker Reminders reads the list you choose and updates those reminders when you choose Apply.</string>
+	<key>NSAppleEventsUsageDescription</key><string>Quicker Reminders asks the Reminders app to flag the reminders you keep.</string>
+</dict>
+</plist>
